@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@fontsource/fira-code':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^6.0.1
+        version: 6.0.1
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
@@ -523,8 +523,8 @@ packages:
   '@emnapi/wasi-threads@1.2.3':
     resolution: {integrity: sha512-ELEBe8PsLvvJ6QMr0zLt8ffvOHW/dc1m3CEzNMg7aJUv3bMaoDtw2TXyDAwkYBuroxxuHEwhRTLJSe5sya547g==}
 
-  '@fontsource/fira-code@5.3.0':
-    resolution: {integrity: sha512-EJL968RJRkakubAj/coU8pSUaeTE5UNoRjtzAr6kGiSZ3jWuN8/AKWHwym/PFUaQL1q7IL/H+EXs4358YhrTBQ==}
+  '@fontsource/fira-code@6.0.1':
+    resolution: {integrity: sha512-YGLQR391SziXXa30RL0/MlJl/WvpPjmJcaJzYl+OIVJeKfmO4hMkMjcbVUUNJ47SvdE4KD3ed3+uZesQhr1XAg==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -2091,7 +2091,7 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@fontsource/fira-code@5.3.0': {}
+  '@fontsource/fira-code@6.0.1': {}
 
   '@img/colour@1.1.0': {}
 
